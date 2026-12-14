@@ -1,0 +1,46 @@
+{
+  "S1": {
+    "Kapten A. Rivai": {
+      "volume": 2893.0,
+      "queue_len": 111.33333333333333,
+      "volume_scale": 3.571604938271605
+    },
+    "Jend. Sudirman Utara": {
+      "volume": 3871.5,
+      "queue_len": 114.5,
+      "volume_scale": 5.325309491059147
+    },
+    "Veteran": {
+      "volume": 2193.5,
+      "queue_len": 106.0,
+      "volume_scale": 4.05452865064695
+    },
+    "Jend. Sudirman Selatan": {
+      "volume": 3814.75,
+      "queue_len": 154.16666666666666,
+      "volume_scale": 2.1431179775280897
+    }
+  },
+  "S2": {
+    "Kapten A. Rivai": {
+      "volume": 2703.0,
+      "queue_len": 111.33333333333333,
+      "volume_scale": 3.337037037037037
+    },
+    "Jend. Sudirman Utara": {
+      "volume": 3449.5,
+      "queue_len": 114.5,
+      "volume_scale": 4.74484181568088
+    },
+    "Veteran": {
+      "volume": 1468.0,
+      "queue_len": 106.0,
+      "volume_scale": 2.713493530499076
+    },
+    "Jend. Sudirman Selatan": {
+      "volume": 3814.75,
+      "queue_len": 154.16666666666666,
+      "volume_scale": 2.1431179775280897
+    }
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.env
+# never commit account files, keys or local paths
+akun*
+*.key
+*secret*
+# VISSIM licence-bound files and binaries are not part of the repository
+*.inpx
+*.layx
+*.sdf

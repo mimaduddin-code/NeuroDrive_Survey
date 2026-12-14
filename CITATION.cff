@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the manuscript below."
+title: "NeuroDrive: code, data and reproduction tests (paper 1, field-survey calibration at the Charitas intersection)"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+license: ["MIT", "CC-BY-4.0"]
+repository-code: "https://github.com/mimaduddin-code/NeuroDrive_Survey"
+authors:
+  - given-names: "Aztri Yuli"
+    family-names: "Kurnia"
+    orcid: "https://orcid.org/0009-0008-8798-1046"
+  - given-names: "Joni"
+    family-names: "Arliansyah"
+    orcid: "https://orcid.org/0009-0001-3210-7609"
+  - given-names: "Edi"
+    family-names: "Kadarsa"
+    orcid: "https://orcid.org/0000-0002-2166-0855"
+preferred-citation:
+  type: article
+  title: "NeuroDrive: A Multilayer Perceptron Framework for Two-Stage Calibration of VISSIM Wiedemann 74 Parameters at a Motorcycle-Dominated Signalized Intersection"
+  journal: "International Journal of Technology"
+  status: "in-review"
+  authors:
+    - {given-names: "Aztri Yuli", family-names: "Kurnia"}
+    - {given-names: "Joni", family-names: "Arliansyah"}
+    - {given-names: "Edi", family-names: "Kadarsa"}

@@ -1,0 +1,10 @@
+stage,run_id,total_error_%,total_error_archived_%,geh_lt5,geh_lt5_archived,passed
+stageA_round1,v8a,-16.08,-16.08,7/12,7/12,False
+stageA_round1,v8b,-15.39,-15.39,7/12,7/12,False
+stageA_round1,v8c,-14.58,-14.58,7/12,7/12,False
+stageA_round2,r2a,-24.7,-24.7,7/12,7/12,False
+stageA_round2,r2b,-15.5,-15.5,7/12,7/12,False
+stageA_round2,r2c,-28.83,-28.83,5/12,5/12,False
+stageA_round2,r2d,-21.95,-21.95,8/12,8/12,False
+stageB,hb81a,-2.75,-2.75,11/12,11/12,True
+stageB,hb81b,-4.58,-4.58,10/12,10/12,False
